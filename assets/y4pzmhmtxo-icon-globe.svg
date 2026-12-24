@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<circle id="Ellipse" cx="12" cy="12" r="9.2" stroke-width="1.6" stroke="#171412"/>
+<mask id="stroke0_0_70" fill="white">
+<path d="M16 12C16 17.5228 14.2091 22 12 22C9.79086 22 8 17.5228 8 12C8 6.47715 9.79086 2 12 2C14.2091 2 16 6.47715 16 12Z"/>
+</mask>
+<ellipse id="Ellipse_2" cx="12" cy="12" rx="4" ry="10" stroke-width="3.2" stroke="#171412" mask="url(#stroke0_0_70)"/>
+<rect id="Rectangle" x="2" y="11.2" width="20" height="1.6" fill="#E8590C"/>
+</g>
+</svg>
